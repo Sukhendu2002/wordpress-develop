@@ -68,7 +68,7 @@ class Tests_Image_Editor_Imagick extends WP_Image_UnitTestCase {
 	/**
 	 * Tests that pre-sampling does not upscale the source image.
 	 *
-	 * @ticket 48842
+	 * @ticket 48522
 	 */
 	public function test_thumbnail_image_presampling_does_not_upscale() {
 		$image = new class() {
